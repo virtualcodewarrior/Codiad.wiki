@@ -6,13 +6,9 @@ Plugins are extensions to Codiad's core functions. Each plugin is stored in the 
 
 Put the folder of your plugin into the plugins folder. Enable it in the "Plugins" menu
 
-## How to get your own plugin into the marketplace
-
-If you would like to submit a plugin, please email the GitHub repository and information about your plugin to dev[at]codiad.com. Please note: While we test plugins before adding them to this list we cannot guarantee quality or provide any warranty. If you have any issues please address them directly with the plugin author. All plugins are also listed on http://market.codiad.com/
-
 ## How to write own plugins
 
-Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/Codiad/Codiad-Plugin-Template
+Each plugin needs at least 2 files to have in its directory. There is also a template available at https://github.com/virtualcodewarrior/Codiad-Plugin-Template
 
 **Meta Data File**
 
@@ -54,7 +50,7 @@ Just attach a screenshot, named ```screen.png```, to your repository.
 
 **Include to Settings dialog** 
 
-See [Settings & Plugins](https://github.com/Codiad/Codiad/wiki/Settings-and-plugins)
+See [Settings & Plugins](https://github.com/virtualcodewarrior/Codiad/wiki/Settings-and-plugins)
 
 **Using the exclude function**
 

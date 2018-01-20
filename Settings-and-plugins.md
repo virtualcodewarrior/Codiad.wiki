@@ -30,7 +30,7 @@ Expand your ``plugin.json``:
 Your ``file`` provides your configs as html file. You can expand this entry with GET parameters.
 
 ### Saving logic
-Each input field with the html class ``setting`` are automaticly saved in the localStorage with the key which has to be provided as ``data-setting`` attribute. For an example see: [settings.system.php](https://github.com/Codiad/Codiad/tree/master/components/settings/settings.system.php#L12).
+Each input field with the html class ``setting`` are automaticly saved in the localStorage with the key which has to be provided as ``data-setting`` attribute. For an example see: [settings.system.php](https://github.com/virtualcodewarrior/Codiad/tree/master/components/settings/settings.system.php#L12).
 
 If you want to implement a more complex logic like preprocessing your configs use the amplify publication ``settings.dialog.save``.
 

@@ -2,11 +2,7 @@ Themes are design extensions for Codiad to give your personal style to your user
 
 ## How do I add a new theme to Codiad
 
-All themes are located in `themes`. Put your new theme in this folder and replace the default theme in your configuration with the folder-name of your theme: https://github.com/Codiad/Codiad/blob/master/config.example.php#L20
-
-## How to get your own theme into the marketplace
-
-If you would like to submit a theme , please email the GitHub repository and information about your theme  to dev[at]codiad.com. Please note: While we test themes before adding them to this list we cannot guarantee quality or provide any warranty. If you have any issues please address them directly with the theme author.
+All themes are located in `themes`. Put your new theme in this folder and replace the default theme in your configuration with the folder-name of your theme: https://github.com/virtualcodewarrior/Codiad/blob/master/config.example.php#L20
 
 ## How to create a new theme for Codiad
 

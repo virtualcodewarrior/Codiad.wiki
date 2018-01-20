@@ -1,7 +1,7 @@
 ### Tutorials
 
-- [Quick Installation on Ubuntu](https://github.com/Codiad/Codiad/wiki/Quick-install-on-Ubuntu)
-- [Quick Installation on CentOS](https://github.com/Codiad/Codiad/wiki/Quick-install-on-CentOS)
+- [Quick Installation on Ubuntu](https://github.com/virtualcodewarrior/Codiad/wiki/Quick-install-on-Ubuntu)
+- [Quick Installation on CentOS](https://github.com/virtualcodewarrior/Codiad/wiki/Quick-install-on-CentOS)
 - [[Quick installation using Docker]]
 
 ### General Installation Guide
@@ -43,5 +43,5 @@ and the following extensions to be loaded
 
 Note: Codiad will also work without these enabled.
 
-- [Configuration example on Apache 2](https://github.com/Codiad/Codiad/wiki/Install-on-Apache-2)
-- [Configuration example on Nginx](https://github.com/Codiad/Codiad/wiki/Install-on-Nginx)
+- [Configuration example on Apache 2](https://github.com/virtualcodewarrior/Codiad/wiki/Install-on-Apache-2)
+- [Configuration example on Nginx](https://github.com/virtualcodewarrior/Codiad/wiki/Install-on-Nginx)
